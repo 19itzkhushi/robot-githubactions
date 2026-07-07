@@ -29,15 +29,21 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-    
+
+      - name: Check Repository Structure
+        run: |
+          pwd
+          ls -la
+          find . -name requirements.txt
+
       - name: Install Dependencies
         run: |
-         python -m pip install --upgrade pip
-         pip install -r Robot-Selenium-Sample/requirements.txt    
+          python -m pip install --upgrade pip
+          pip install -r Robot-Selenium-Sample/requirements.txt
 
       - name: Run Robot Framework Tests
         run: |
-          robot Robot-Selenium-Sample/Tests/sample_test.robot
+          robot --outputdir Robot-Selenium-Sample/results Robot-Selenium-Sample/Tests/sample_test.robot
 
       - name: Upload Robot Reports
         if: always()
@@ -45,6 +51,6 @@ jobs:
         with:
           name: Robot-Framework-Reports
           path: |
-            log.html
-            report.html
-            output.xml
+            Robot-Selenium-Sample/results/log.html
+            Robot-Selenium-Sample/results/report.html
+            Robot-Selenium-Sample/results/output.xml
