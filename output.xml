@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.7 on win32)" generated="2026-07-07T19:05:23.360876" rpa="false" schemaversion="5">
+<suite id="s1" name="Sample Test" source="C:\robot_framework_ML\Robot-Selenium-Sample\Tests\sample_test.robot">
+<test id="s1-t1" name="Delete Reservation Test" line="23">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-07-07T19:05:23.594475" level="WARN">desired_capabilities has been deprecated and removed. Please use options to configure browsers as per documentation.</msg>
+<msg time="2026-07-07T19:05:23.594815" level="INFO">Opening browser 'Safari' to base url 'https://testautoat2026.preprod-bnetwork.com/Login.aspx' through remote server at 'https://khushictestmuai:LT_vuJsWOQrB8O9JFHmWG0WxyuoP9fX5etQ0mUzUS5YICynpfO@hub.lambdatest.com/wd/hub'.</msg>
+<msg time="2026-07-07T19:05:48.522836" level="INFO">C:\Users\khushic\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\remote_connection.py:421: UserWarning: Embedding username and password in URL could be insecure, use ClientConfig instead
+  headers = self.get_remote_connection_headers(parsed_url, self._client_config.keep_alive)</msg>
+<arg>https://testautoat2026.preprod-bnetwork.com/Login.aspx</arg>
+<arg>browser=${BROWSER}</arg>
+<arg>remote_url=${REMOTE_URL}</arg>
+<arg>desired_capabilities=${CAPABILITIES}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-07-07T19:05:23.593884" elapsed="24.929626"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-07-07T19:05:48.525747" elapsed="0.088993"/>
+</kw>
+<kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
+<arg>9s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2026-07-07T19:05:48.615487" elapsed="0.078938"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//*[@id="txtUserName"]</arg>
+<arg>20s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-07-07T19:05:48.695033" elapsed="0.292290"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-07-07T19:05:48.988390" level="INFO">Typing text 'contact@testautoat.com' into text field 'xpath=//input[@id='txtUserName']'.</msg>
+<arg>xpath=//input[@id='txtUserName']</arg>
+<arg>contact@testautoat.com</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-07-07T19:05:48.987949" elapsed="0.462451"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//*[@id="txtPassword"]</arg>
+<arg>20s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-07-07T19:05:49.451166" elapsed="0.188689"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-07-07T19:05:49.641359" level="INFO">Typing password into text field 'xpath=//*[@id="txtPassword"]'.</msg>
+<msg time="2026-07-07T19:05:49.837003" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>xpath=//*[@id="txtPassword"]</arg>
+<arg>CTA485*84at*A</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-07-07T19:05:49.640770" elapsed="0.330534"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-07-07T19:05:54.972871" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-07-07T19:05:49.972056" elapsed="5.001102"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-07-07T19:05:54.974268" level="INFO">Clicking button '//*[@id="submitLoginBtn"]'.</msg>
+<arg>//*[@id="submitLoginBtn"]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-07-07T19:05:54.973910" elapsed="0.320471"/>
+</kw>
+<kw name="Wait For Ajax Spinner To Disappear">
+<kw name="Run Keyword And Ignore Error" owner="BuiltIn">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<msg time="2026-07-07T19:05:59.500556" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-07-07T19:05:59.500770" level="FAIL">NoSuchFrameException: Message: 
+</msg>
+<arg>xpath=//div[@id='ctl00_ctl00_ContentPlaceHolder2_ContentPlaceHolder2_wucReservations_updateProgress']//div[@class='light-style activity-metro']</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="FAIL" start="2026-07-07T19:05:55.300067" elapsed="4.234417">NoSuchFrameException: Message: 
+</status>
+</kw>
+<arg>Wait Until Element Is Visible</arg>
+<arg>xpath=//div[@id='ctl00_ctl00_ContentPlaceHolder2_ContentPlaceHolder2_wucReservations_updateProgress']//div[@class='light-style activity-metro']</arg>
+<arg>5s</arg>
+<doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
+<status status="PASS" start="2026-07-07T19:05:55.299660" elapsed="4.235028"/>
+</kw>
+<kw name="Wait Until Element Is Not Visible" owner="SeleniumLibrary">
+<arg>xpath=//div[@id='ctl00_ctl00_ContentPlaceHolder2_ContentPlaceHolder2_wucReservations_updateProgress']//div[@class='light-style activity-metro']</arg>
+<arg>90s</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" start="2026-07-07T19:05:59.534884" elapsed="9.066654"/>
+</kw>
+<status status="PASS" start="2026-07-07T19:05:55.298602" elapsed="13.303234"/>
+</kw>
+<kw name="Delete First Reservation">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-07-07T19:06:08.604226" level="INFO">${table_xpath} = //table[contains(@id,'wucReservations_gvReservations')]</msg>
+<var>${table_xpath}</var>
+<arg>//table[contains(@id,'wucReservations_gvReservations')]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-07-07T19:06:08.603775" elapsed="0.000543"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<msg time="2026-07-07T19:07:14.366008" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-2.png"&gt;&lt;img src="selenium-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-07-07T19:07:14.366322" level="FAIL">TimeoutException: Message: 
+</msg>
+<arg>xpath=//table[contains(@id,'wucReservations_gvReservations')]//tr</arg>
+<arg>60s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="FAIL" start="2026-07-07T19:06:08.604621" elapsed="65.770333">TimeoutException: Message: 
+</status>
+</kw>
+<kw name="Get WebElements" owner="SeleniumLibrary">
+<var>@{rows}</var>
+<arg>xpath=//table[contains(@id,'wucReservations_gvReservations')]//tr</arg>
+<doc>Returns a list of WebElement objects matching the ``locator``.</doc>
+<status status="NOT RUN" start="2026-07-07T19:07:14.375209" elapsed="0.000045"/>
+</kw>
+<kw name="Get Length" owner="BuiltIn">
+<var>${count}</var>
+<arg>${rows}</arg>
+<doc>Returns and logs the length of the given item as an integer.</doc>
+<status status="NOT RUN" start="2026-07-07T19:07:14.375391" elapsed="0.000036"/>
+</kw>
+<kw name="Should Be True" owner="BuiltIn">
+<arg>${count} &gt; 1</arg>
+<doc>Fails if the given condition is not true.</doc>
+<status status="NOT RUN" start="2026-07-07T19:07:14.375541" elapsed="0.000036"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>Total Rows = ${count}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-07-07T19:07:14.375762" elapsed="0.000054"/>
+</kw>
+<for flavor="IN RANGE">
+<iter>
+<kw name="Log" owner="BuiltIn">
+<arg>Current Row Index: ${row_index}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-07-07T19:07:14.376381" elapsed="0.000058"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>count value is ${count}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-07-07T19:07:14.376627" elapsed="0.000375"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<var>${xpath_row_index}</var>
+<arg>${row_index} + 1</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="NOT RUN" start="2026-07-07T19:07:14.377229" elapsed="0.000060"/>
+</kw>
+<kw name="Get WebElements" owner="SeleniumLibrary">
+<var>${cells}</var>
+<arg>${table_xpath}//tr[${xpath_row_index}]//td</arg>
+<doc>Returns a list of WebElement objects matching the ``locator``.</doc>
+<status status="NOT RUN" start="2026-07-07T19:07:14.377500" elapsed="0.000055"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>----printing cells ${cells}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-07-07T19:07:14.377772" elapsed="0.000057"/>
+</kw>
+<kw name="Get Length" owner="BuiltIn">
+<var>${cell_count}</var>
+<arg>${cells}</arg>
+<doc>Returns and logs the length of the given item as an integer.</doc>
+<status status="NOT RUN" start="2026-07-07T19:07:14.378006" elapsed="0.000053"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<arg>Row ${xpath_row_index} has ${cell_count} cells</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="NOT RUN" start="2026-07-07T19:07:14.378243" elapsed="0.000052"/>
+</kw>
+<var name="${row_index}"/>
+<status status="NOT RUN" start="2026-07-07T19:07:14.376203" elapsed="0.002178"/>
+</iter>
+<var>${row_index}</var>
+<value>${count}</value>
+<status status="NOT RUN" start="2026-07-07T19:07:14.375955" elapsed="0.002532"/>
+</for>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>xpath=(//table[contains(@id,'wucReservations_gvReservations')]//tr)[2]//a[contains(@class,'delete') or contains(@title,'Delete')]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-07-07T19:07:14.378698" elapsed="0.000052"/>
+</kw>
+<kw name="Run Keyword And Ignore Error" owner="BuiltIn">
+<arg>Wait Until Element Is Visible</arg>
+<arg>xpath=//div[contains(@class,'jconfirm-type-blue')]//div[@class='jconfirm-buttons']//button[contains(@class,'btn-default')]</arg>
+<arg>15s</arg>
+<doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
+<status status="NOT RUN" start="2026-07-07T19:07:14.378939" elapsed="0.000057"/>
+</kw>
+<kw name="Run Keyword And Ignore Error" owner="BuiltIn">
+<arg>Click Button</arg>
+<arg>xpath=//div[contains(@class,'jconfirm-type-blue')]//div[@class='jconfirm-buttons']//button[contains(@class,'btn-default')]</arg>
+<doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
+<status status="NOT RUN" start="2026-07-07T19:07:14.379175" elapsed="0.000259"/>
+</kw>
+<kw name="Wait For Ajax Spinner To Disappear">
+<status status="NOT RUN" start="2026-07-07T19:07:14.379833" elapsed="0.000077"/>
+</kw>
+<status status="FAIL" start="2026-07-07T19:06:08.603035" elapsed="65.777035">TimeoutException: Message: 
+</status>
+</kw>
+<kw name="Execute Javascript" owner="SeleniumLibrary">
+<arg>lambda-status=passed</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="NOT RUN" start="2026-07-07T19:07:14.382359" elapsed="0.000070"/>
+</kw>
+<kw name="Execute Javascript" owner="SeleniumLibrary">
+<arg>lambda-name=Delete Reservation</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="NOT RUN" start="2026-07-07T19:07:14.383388" elapsed="0.000064"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="NOT RUN" start="2026-07-07T19:07:14.384393" elapsed="0.000065"/>
+</kw>
+<status status="FAIL" start="2026-07-07T19:05:23.593132" elapsed="110.792321">TimeoutException: Message: 
+</status>
+</test>
+<status status="FAIL" start="2026-07-07T19:05:23.361864" elapsed="111.032100"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Sample Test" id="s1" pass="0" fail="1" skip="0">Sample Test</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-07-07T19:05:23.594475" level="WARN">desired_capabilities has been deprecated and removed. Please use options to configure browsers as per documentation.</msg>
+</errors>
+</robot>
